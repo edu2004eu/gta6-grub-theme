@@ -1,57 +1,65 @@
 desktop-image: "background.png"
-desktop-color: "#08080f"
-terminal-font: "Noto Sans Regular 14"
+desktop-image-scale-method: "padding"
+desktop-image-h-align: "right"
+desktop-image-v-align: "center"
+desktop-color: "#080812"
+terminal-font: "Noto Sans Regular 16"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
 title-text: ""
 
 + label {
-    left = 120
-    top = 236
-    width = 560
-    height = 28
+    left = 6%
+    top = 22%
+    width = 640
+    height = 36
     text = "SELECT AN OPERATING SYSTEM"
-    font = "Noto Sans Bold 20"
+    font = "Noto Sans Bold 24"
     color = "#ff5fa2"
     align = "left"
 }
 
 + boot_menu {
-    left = 120
-    top = 290
-    width = 560
-    height = 520
-    item_font = "Noto Sans Regular 20"
+    left = 6%
+    top = 22%+64
+    width = 640
+    height = 52%
+    item_font = "Noto Sans Regular 24"
     item_color = "#b4b4c8"
-    selected_item_font = "Noto Sans Regular 20"
+    selected_item_font = "Noto Sans Regular 24"
     selected_item_color = "#ffffff"
-    icon_width = 40
-    icon_height = 40
-    item_icon_space = 22
-    item_height = 56
+    icon_width = 24
+    icon_height = 24
+    item_icon_space = 20
+    item_height = 64
     item_padding = 16
     item_spacing = 8
+    item_pixmap_style = "item_*.png"
     selected_item_pixmap_style = "select_*.png"
     scrollbar = false
 }
 
 + label {
     id = "__timeout__"
-    left = 120
-    top = 870
-    width = 560
-    height = 24
+    left = 6%
+    top = 82%
+    width = 640
+    height = 28
     text = "Booting in %d s"
-    font = "Noto Sans Regular 14"
+    font = "Noto Sans Regular 16"
     color = "#8a8aa6"
     align = "left"
 }
 
 + label {
-    left = 120
-    top = 990
+    left = 6%
+    top = 100%-80
     width = 900
-    height = 24
+    height = 28
     text = "Up / Down  select      Enter  boot      E  edit      C  console"
-    font = "Noto Sans Regular 14"
+    font = "Noto Sans Regular 16"
     color = "#6c6c88"
     align = "left"
 }

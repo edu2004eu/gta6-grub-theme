@@ -25,7 +25,7 @@ set_var() {
 
 cp "$CFG" "$CFG.bak-$NAME"
 set_var GRUB_THEME "\"$DEST/theme.txt\""
-set_var GRUB_GFXMODE "1920x1080,auto"
+set_var GRUB_GFXMODE "${1:-1920x1080,auto}"
 set_var GRUB_TERMINAL_OUTPUT "\"gfxterm\""
 
 if command -v update-grub >/dev/null; then
